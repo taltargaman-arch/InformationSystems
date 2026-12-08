@@ -1,0 +1,11 @@
+{% extends "layout.html" %}
+{% block content %}
+    {% if error %}<p>{{ error }}</p>{% endif %}
+    <br><br>
+<h2>Enter Your Name</h2>
+    <form action= "/" method="post">
+        <input type="text" name="user_name" maxlength="320" required
+               pattern=".*\S.*" title="Enter at least one non-space character.">
+      <input type="image" src="{{ url_for('static', filename='start_button.png') }}" width="100" height="50">
+    </form>
+{% endblock %}

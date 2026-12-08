@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+{% block content %}
+    <h2>Results</h2>
+    <table class="table">
+        <tr><th>User</th><th>Correct</th></tr>
+        {% for player in scores %}
+          <tr><td>{{ player.user_name }}</td><td>{{ player.correct_answers }}</td></tr>
+        {% endfor %}
+    </table>
+{% endblock %}

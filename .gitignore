@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+flask_session_data/
+instance/
+.idea/
+.venv/
+
+# Elastic Beanstalk files
+.elasticbeanstalk/*
+!.elasticbeanstalk/*.cfg.yml
+!.elasticbeanstalk/*.global.yml
